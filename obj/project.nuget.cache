@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "YdfO37pUx9A=",
+  "success": true,
+  "projectFilePath": "/Users/laminendiaye/Documents/cours_dotnet/BoutiqueDiayma2025-master 3/P2FixAnAppDotNetCode/Diayma.csproj",
+  "expectedPackageFiles": [
+    "/Users/laminendiaye/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "/Users/laminendiaye/.nuget/packages/microsoft.extensions.localization/8.0.0/microsoft.extensions.localization.8.0.0.nupkg.sha512",
+    "/Users/laminendiaye/.nuget/packages/microsoft.extensions.localization.abstractions/8.0.0/microsoft.extensions.localization.abstractions.8.0.0.nupkg.sha512",
+    "/Users/laminendiaye/.nuget/packages/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "/Users/laminendiaye/.nuget/packages/microsoft.extensions.options/8.0.0/microsoft.extensions.options.8.0.0.nupkg.sha512",
+    "/Users/laminendiaye/.nuget/packages/microsoft.extensions.primitives/8.0.0/microsoft.extensions.primitives.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
